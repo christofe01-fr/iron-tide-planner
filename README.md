@@ -1,0 +1,75 @@
+# Operation Iron Tide: package planner
+
+**English** | [Français](#français)
+
+Free, unofficial companion tool for the DCS World campaign *F/A-18C & F-14 Operation Iron Tide* by Sandman Simulations. It is a single HTML page that runs in your browser, in English or French.
+
+> **Beta.** The DTC cartridge loads in the Hornet on the ground, but has not yet been flown through a complete mission. Check your waypoints before you rely on them.
+
+## What it does
+
+- Tick what the briefing announces: available pairs, active SAM sites, bases, targets, CAS requests.
+- Choose your objectives: the page proposes the packages, the squadrons that can take them, and the push offsets between SEAD, escort and strike.
+- Choose the task you fly yourself (Hornet or Tomcat): loadout and flight plan, plus target coordinates and a DTC cartridge file for the Hornet.
+- Save your plans as named scenarios.
+
+## How to use it
+
+1. Click **Code**, then **Download ZIP**, and extract the files into one folder.
+2. Open `iron-tide-planner.html` in Edge, Chrome or Firefox. There is nothing to install.
+3. On first use, load two files from your own installation, in `DCS World\Mods\campaigns\FA-18C & F-14 Iron Tide`:
+   - any one of the four `Dynamic mission ....miz` files (required);
+   - `Doc\Operation Iron Tide - Documentation.pdf` (recommended, for target names, coordinates and elevations).
+
+Full instructions: [iron-tide-planner-manual.pdf](iron-tide-planner-manual.pdf).
+
+## Good to know
+
+- **You must own the campaign.** The page ships without the mission file or the documentation.
+- Your files are read on your computer and nothing is uploaded. Reading the PDF needs an internet connection once, to download the pdf.js reader.
+- The results are estimates: the campaign logic is not read.
+- Found a problem? Open an [issue](https://github.com/christofe01-fr/iron-tide-planner/issues), in English or French. Please do not attach campaign files.
+
+## Licence
+
+By Wolf (Discord: Wolf). [CC BY-NC 4.0](LICENSE): free to use, share and adapt with credit, no commercial use. Campaign names and the campaign images shown in the manuals belong to their owners and are not covered by this licence.
+
+Shared with the agreement of Sandman Simulations. Not affiliated with Sandman Simulations or Eagle Dynamics.
+
+---
+
+## Français
+
+Outil gratuit et non officiel pour la campagne DCS World *F/A-18C & F-14 Operation Iron Tide* de Sandman Simulations. C'est une seule page HTML qui s'ouvre dans le navigateur, en français ou en anglais.
+
+> **Version bêta.** La cartouche DTC se charge au sol dans le Hornet, mais n'a pas encore été essayée sur une mission complète. Vérifiez vos points de route avant de vous y fier.
+
+### Ce qu'il fait
+
+- Cochez ce qu'annonce le briefing : paires disponibles, sites sol-air actifs, bases, cibles, demandes de CAS.
+- Choisissez vos objectifs : la page propose les paquets, les escadrons possibles et les écarts de push entre SEAD, escorte et frappe.
+- Choisissez la tâche que vous volez (Hornet ou Tomcat) : emport et plan de vol, avec en plus les coordonnées des cibles et une cartouche DTC pour le Hornet.
+- Enregistrez vos plans sous forme de scénarios.
+
+### Utilisation
+
+1. Cliquez sur **Code**, puis **Download ZIP**, et décompressez les fichiers dans un même dossier.
+2. Ouvrez `iron-tide-planner.html` dans Edge, Chrome ou Firefox. Il n'y a rien à installer.
+3. Au premier lancement, chargez deux fichiers de votre installation, dans `DCS World\Mods\campaigns\FA-18C & F-14 Iron Tide` :
+   - un des quatre fichiers `Dynamic mission ....miz` (obligatoire) ;
+   - `Doc\Operation Iron Tide - Documentation.pdf` (conseillé, pour les noms, coordonnées et altitudes des cibles).
+
+Mode d'emploi complet : [manuel-planificateur-iron-tide.pdf](manuel-planificateur-iron-tide.pdf).
+
+### Bon à savoir
+
+- **Il faut posséder la campagne.** La page est fournie sans le fichier de mission ni la documentation.
+- Vos fichiers sont lus sur votre ordinateur, rien n'est envoyé. La lecture du PDF demande une connexion internet une fois, pour télécharger le lecteur pdf.js.
+- Les résultats sont des estimations : la logique de la campagne n'est pas lue.
+- Un problème ? Ouvrez une [issue](https://github.com/christofe01-fr/iron-tide-planner/issues), en français ou en anglais, sans y joindre de fichier de la campagne.
+
+### Licence
+
+Par Wolf (Discord : Wolf). [CC BY-NC 4.0](LICENSE) : utilisation, partage et adaptation libres en citant l'auteur, sans usage commercial. Les noms de la campagne et ses images visibles dans les manuels appartiennent à leurs propriétaires et ne sont pas couverts par cette licence.
+
+Partagé avec l'accord de Sandman Simulations. Sans lien avec Sandman Simulations ni Eagle Dynamics.
