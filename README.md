@@ -4,6 +4,8 @@
 
 Free, unofficial companion tool for the DCS World campaign *F/A-18C & F-14 Operation Iron Tide* by Sandman Simulations. It is a single HTML page that runs in your browser, in English or French.
 
+**Unofficial tool, shared with the kind permission of Sandman Simulations, the author of the campaign. It is not made or supported by them.**
+
 > **Beta.** The DTC cartridge loads in the Hornet on the ground, but has not yet been flown through a complete mission. Check your waypoints before you rely on them.
 
 ## What it does
@@ -34,13 +36,15 @@ Full instructions: [iron-tide-planner-manual.pdf](iron-tide-planner-manual.pdf).
 
 By Wolf (Discord: Wolf). [CC BY-NC 4.0](LICENSE): free to use, share and adapt with credit, no commercial use. Campaign names and the campaign images shown in the manuals belong to their owners and are not covered by this licence.
 
-Shared with the agreement of Sandman Simulations. Not affiliated with Sandman Simulations or Eagle Dynamics.
+Not affiliated with Sandman Simulations or Eagle Dynamics.
 
 ---
 
 ## Français
 
 Outil gratuit et non officiel pour la campagne DCS World *F/A-18C & F-14 Operation Iron Tide* de Sandman Simulations. C'est une seule page HTML qui s'ouvre dans le navigateur, en français ou en anglais.
+
+**Outil non officiel, partagé avec l'aimable autorisation de Sandman Simulations, auteur de la campagne, qui n'en assure ni la réalisation ni le support.**
 
 > **Version bêta.** La cartouche DTC se charge au sol dans le Hornet, mais n'a pas encore été essayée sur une mission complète. Vérifiez vos points de route avant de vous y fier.
 
@@ -72,4 +76,4 @@ Mode d'emploi complet : [manuel-planificateur-iron-tide.pdf](manuel-planificateu
 
 Par Wolf (Discord : Wolf). [CC BY-NC 4.0](LICENSE) : utilisation, partage et adaptation libres en citant l'auteur, sans usage commercial. Les noms de la campagne et ses images visibles dans les manuels appartiennent à leurs propriétaires et ne sont pas couverts par cette licence.
 
-Partagé avec l'accord de Sandman Simulations. Sans lien avec Sandman Simulations ni Eagle Dynamics.
+Sans lien avec Sandman Simulations ni Eagle Dynamics.
