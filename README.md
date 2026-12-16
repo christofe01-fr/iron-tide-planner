@@ -6,7 +6,7 @@ Free, unofficial companion tool for the DCS World campaign *F/A-18C & F-14 Opera
 
 **Unofficial tool, shared with the kind permission of Sandman Simulations, the author of the campaign. It is not made or supported by them.**
 
-> **Beta.** The DTC cartridge loads in the Hornet on the ground, but has not yet been flown through a complete mission. Check your waypoints before you rely on them.
+> **Beta.** Feedback is welcome.
 
 ## What it does
 
@@ -46,7 +46,7 @@ Outil gratuit et non officiel pour la campagne DCS World *F/A-18C & F-14 Operati
 
 **Outil non officiel, partagé avec l'aimable autorisation de Sandman Simulations, auteur de la campagne, qui n'en assure ni la réalisation ni le support.**
 
-> **Version bêta.** La cartouche DTC se charge au sol dans le Hornet, mais n'a pas encore été essayée sur une mission complète. Vérifiez vos points de route avant de vous y fier.
+> **Version bêta.** Vos retours sont les bienvenus.
 
 ### Ce qu'il fait
 
