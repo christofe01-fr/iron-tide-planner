@@ -14,6 +14,7 @@ Free, unofficial companion tool for the DCS World campaign *F/A-18C & F-14 Opera
 - Choose your objectives: the page proposes the packages, the squadrons that can take them, and the push offsets between SEAD, escort and strike.
 - Choose the task you fly yourself (Hornet or Tomcat): loadout and flight plan, plus target coordinates and a DTC cartridge file for the Hornet.
 - The plan proposes the base closest to each target; a “Departure base” column lets you choose another one yourself.
+- An “In-game tasking” block lists the F10 menu entries in the order the campaign asks for them, and a “Push list” gives the pushes in order.
 - Save your plans as named scenarios.
 
 ## How to use it
@@ -26,11 +27,11 @@ Free, unofficial companion tool for the DCS World campaign *F/A-18C & F-14 Opera
 
 Full instructions: [iron-tide-planner-manual.pdf](iron-tide-planner-manual.pdf).
 
-### Four ready-made plans (optional)
+### Five ready-made plans (optional)
 
-`iron-tide-scenarios-4-missions-en.json` holds four plans, one per time slot (08:00, 14:00, 19:00, 02:00). The AI flights take SEAD, airbases, helicopter bases and supply depots; you fly a strategic or command target. In **Saved scenarios**, click **Import a file**, choose the file, then **Load** the plan of the day.
+`iron-tide-scenarios-5-missions-en.json` holds the plans of the first five missions of a campaign played by the author: M1 to M4 were flown with these plans, M5 is prepared and not flown yet. In **Saved scenarios**, click **Import a file**, choose the file, then **Load** the plan you want.
 
-Each plan assumes the earlier ones succeeded and that all pairs are available: after loading one, paste or tick the real briefing situation, and the plan adapts. They are suggestions built with the planner's rules, not results tested in the game.
+Each plan keeps the situation of the author's campaign at the time of the flight. Yours will differ: after loading one, paste or tick the situation of your own briefing, and the plan adapts. Not all of these plans reached all their targets in the game: take them as examples.
 
 ## Good to know
 
@@ -61,6 +62,7 @@ Outil gratuit et non officiel pour la campagne DCS World *F/A-18C & F-14 Operati
 - Choisissez vos objectifs : la page propose les paquets, les escadrons possibles et les écarts de push entre SEAD, escorte et frappe.
 - Choisissez la tâche que vous volez (Hornet ou Tomcat) : emport et plan de vol, avec en plus les coordonnées des cibles et une cartouche DTC pour le Hornet.
 - Le plan propose la base la plus proche de chaque cible ; une colonne « Base de départ » permet d'en choisir une autre vous-même.
+- Un bloc « Saisie dans le jeu » donne les lignes du menu F10 dans l'ordre où la campagne les demande, et une « Liste des push » donne les push dans l'ordre.
 - Enregistrez vos plans sous forme de scénarios.
 
 ### Utilisation
@@ -73,11 +75,11 @@ Outil gratuit et non officiel pour la campagne DCS World *F/A-18C & F-14 Operati
 
 Mode d'emploi complet : [manuel-planificateur-iron-tide.pdf](manuel-planificateur-iron-tide.pdf).
 
-#### Quatre plans tout faits (facultatif)
+#### Cinq plans tout faits (facultatif)
 
-`iron-tide-scenarios-4-missions-fr.json` contient quatre plans, un par créneau (08:00, 14:00, 19:00, 02:00). Les patrouilles IA prennent le SEAD, les bases, les bases d'hélicoptères et les dépôts ; vous volez une cible stratégique ou de commandement. Dans **Scénarios enregistrés**, cliquez sur **Importer un fichier**, choisissez le fichier, puis **Charger** le plan du jour.
+`iron-tide-scenarios-5-missions-fr.json` contient les plans des cinq premières missions d'une campagne jouée par l'auteur : M1 à M4 ont été volées avec ces plans, M5 est préparée et pas encore volée. Dans **Scénarios enregistrés**, cliquez sur **Importer un fichier**, choisissez le fichier, puis **Charger** le plan voulu.
 
-Chaque plan suppose que les précédents ont réussi et que toutes les paires sont disponibles : après l'avoir chargé, collez ou cochez la vraie situation du briefing, et le plan s'adapte. Ce sont des propositions construites avec les règles du planificateur, pas des résultats essayés en jeu.
+Chaque plan garde la situation de la campagne de l'auteur au moment du vol. La vôtre sera différente : après l'avoir chargé, collez ou cochez la situation de votre propre briefing, et le plan s'adapte. Ces plans n'ont pas tous atteint toutes leurs cibles en jeu : prenez-les comme des exemples.
 
 ### Bon à savoir
 
