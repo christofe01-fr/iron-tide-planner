@@ -6,7 +6,7 @@ Free, unofficial companion tool for the DCS World campaign *F/A-18C & F-14 Opera
 
 **Unofficial tool, shared with the kind permission of Sandman Simulations, the author of the campaign. It is not made or supported by them.**
 
-> **Beta.** Feedback is welcome.
+> Flown through a complete campaign: 14 missions, victory. Feedback is still welcome.
 
 ## What it does
 
@@ -27,11 +27,11 @@ Free, unofficial companion tool for the DCS World campaign *F/A-18C & F-14 Opera
 
 Full instructions: [iron-tide-planner-manual.pdf](iron-tide-planner-manual.pdf).
 
-### Five ready-made plans (optional)
+### Add-on: the 14 plans of a winning campaign (optional)
 
-`iron-tide-scenarios-5-missions-en.json` holds the plans of the first five missions of a campaign played by the author: M1 to M4 were flown with these plans, M5 is prepared and not flown yet. In **Saved scenarios**, click **Import a file**, choose the file, then **Load** the plan you want.
+`iron-tide-campaign-14-missions-en.json` holds the fourteen plans, M1 to M14, of a campaign played by the author from start to finish and won at mission 14. In **Saved scenarios**, click **Import a file**, choose the file, then **Load** the plan you want.
 
-Each plan keeps the situation of the author's campaign at the time of the flight. Yours will differ: after loading one, paste or tick the situation of your own briefing, and the plan adapts. Not all of these plans reached all their targets in the game: take them as examples.
+Each plan keeps the situation of the author's campaign at the time of the flight. Yours will differ: after loading one, paste or tick the situation of your own briefing, and the plan adapts. Not all of these plans reached all their targets in the game, and M6 and M14 were adjusted in the briefing room: take them as a guideline, not as a recipe.
 
 ## Good to know
 
@@ -54,7 +54,7 @@ Outil gratuit et non officiel pour la campagne DCS World *F/A-18C & F-14 Operati
 
 **Outil non officiel, partagé avec l'aimable autorisation de Sandman Simulations, auteur de la campagne, qui n'en assure ni la réalisation ni le support.**
 
-> **Version bêta.** Vos retours sont les bienvenus.
+> Éprouvé sur une campagne complète : 14 missions, victoire. Vos retours restent les bienvenus.
 
 ### Ce qu'il fait
 
@@ -75,11 +75,11 @@ Outil gratuit et non officiel pour la campagne DCS World *F/A-18C & F-14 Operati
 
 Mode d'emploi complet : [manuel-planificateur-iron-tide.pdf](manuel-planificateur-iron-tide.pdf).
 
-#### Cinq plans tout faits (facultatif)
+#### Complément : les 14 plans d'une campagne gagnée (facultatif)
 
-`iron-tide-scenarios-5-missions-fr.json` contient les plans des cinq premières missions d'une campagne jouée par l'auteur : M1 à M4 ont été volées avec ces plans, M5 est préparée et pas encore volée. Dans **Scénarios enregistrés**, cliquez sur **Importer un fichier**, choisissez le fichier, puis **Charger** le plan voulu.
+`iron-tide-campaign-14-missions-fr.json` contient les quatorze plans, M1 à M14, d'une campagne jouée par l'auteur du début à la fin et gagnée à la mission 14. Dans **Scénarios enregistrés**, cliquez sur **Importer un fichier**, choisissez le fichier, puis **Charger** le plan voulu.
 
-Chaque plan garde la situation de la campagne de l'auteur au moment du vol. La vôtre sera différente : après l'avoir chargé, collez ou cochez la situation de votre propre briefing, et le plan s'adapte. Ces plans n'ont pas tous atteint toutes leurs cibles en jeu : prenez-les comme des exemples.
+Chaque plan garde la situation de la campagne de l'auteur au moment du vol. La vôtre sera différente : après l'avoir chargé, collez ou cochez la situation de votre propre briefing, et le plan s'adapte. Ces plans n'ont pas tous atteint toutes leurs cibles en jeu, et M6 et M14 ont été ajustés en salle de briefing : prenez-les comme un fil conducteur, pas comme une recette.
 
 ### Bon à savoir
 
